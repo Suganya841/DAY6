@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox and CSS Tasks</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            border: 2px solid black;
+            margin: 20px ;
+            padding: 10px;
+        }
+
+        .box {
+            background-color: lightblue;
+            border: 1px solid blue;
+            padding: 20px;
+            margin: 5px;
+            text-align: center;
+        }
+
+        .row-container {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .column-container {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .wrap-container {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .wrap-container .box {
+            width: 100px;
+        }
+
+        .center-container {
+            display: flex;
+            justify-content: center;
+        }
+
+        .space-between-container {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .vertical-center-container {
+            display: flex;
+            align-items: center;
+            height: 200px;
+        }
+
+        .hidden-btn {
+            visibility: hidden;
+        }
+
+        .block-span {
+            display: block;
+            background-color: lightgreen;
+            margin: 5px 0;
+        }
+
+    </style>
+</head>
+<body>
+
+<h2>1. Flex Row (3 Boxes)</h2>
+<div class="container row-container">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+</div>
+
+<h2>2. Flex Column (4 Boxes)</h2>
+<div class="container column-container">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+    <div class="box">Box 4</div>
+</div>
+
+<h2>3. Flex Wrap (6 Boxes)</h2>
+<div class="container wrap-container">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+    <div class="box">4</div>
+    <div class="box">5</div>
+    <div class="box">6</div>
+</div>
+
+<h2>4. Center Horizontally</h2>
+<div class="container center-container">
+    <div class="box">A</div>
+    <div class="box">B</div>
+    <div class="box">C</div>
+</div>
+
+<h2>5. Space Between</h2>
+<div class="container space-between-container">
+    <div class="box">One</div>
+    <div class="box">Two</div>
+    <div class="box">Three</div>
+</div>
+
+<h2>6. Vertical Center (Different Heights)</h2>
+<div class="container vertical-center-container">
+    <div class="box" style="height: 50px;">Small</div>
+    <div class="box" style="height: 100px;">Medium</div>
+    <div class="box" style="height: 150px;">Large</div>
+</div>
+
+<h2>7. Visibility Hidden Button</h2>
+<button class="hidden-btn">Hidden Button</button>
+<p> The space is still occupied because visibility: hidden only hides the element but keeps its space.</p>
+
+<h2>8. Inline Styled Div</h2>
+<div style="background-color: pink; color: black; padding: 20px; text-align: center;">
+    This div is styled using inline CSS.
+</div>
+
+<h2>9. Span with Block Display</h2>
+<span class="block-span">HELLO</span>
+<span class="block-span">HI</span>
+
+</body>
+</html>
